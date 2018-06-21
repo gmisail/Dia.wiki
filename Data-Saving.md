@@ -28,6 +28,8 @@ How do we get data that has been previously stored? Well, it is as easy as setti
 
 `Dia.data.get("name");`
 
+By the way, this command will get previously stored variables AND variables set in the current state i.e. variables that have not yet been saved. 
+
 ## Erasing Data
 
 Let's say we want to erase our game save. Thankfully, it is very easy. 
