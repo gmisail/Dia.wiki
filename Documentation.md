@@ -1,0 +1,1 @@
+I'll try my best to document Dia, but as the codebase grows, this will become more and more difficult.
